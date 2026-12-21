@@ -1,0 +1,71 @@
+WEEK 1 – Java Fundamentals ☕
+I'll give you all the assignment programs in simple Java code, suitable for beginners. You can copy and run them in VS Code, IntelliJ, or Eclipse.
+1. Basic Calculator Program
+Aim: To perform addition, subtraction, multiplication, and division using user input.
+import java.util.Scanner;
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        int a = sc.nextInt();
+
+        System.out.print("Enter second number: ");
+        int b = sc.nextInt();
+
+        System.out.println("Addition: " + (a + b));
+        System.out.println("Subtraction: " + (a - b));
+        System.out.println("Multiplication: " + (a * b));
+
+        if (b != 0) {
+            System.out.println("Division: " + (a / (double)b));
+        } else {
+            System.out.println("Division is not possible");
+        }
+
+        sc.close();
+    }
+}
+Sample Output:
+Enter first number: 20
+Enter second number: 10
+Addition: 30
+Subtraction: 10
+Multiplication: 200
+Division: 2.0
+2. Grade Evaluation Program
+Aim: To calculate the student's grade based on marks using conditional statements.
+
+Grade criteria:
+- 90–100 → A
+- 75–89 → B
+- 50–74 → C
+- Below 50 → Fail
+
+import java.util.Scanner;
+public class Grade {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter student marks: ");
+        int marks = sc.nextInt();
+        if (marks < 0 || marks > 100) {
+            System.out.println("Invalid marks");
+        }
+        else if (marks >= 90) {
+            System.out.println("Grade: A");
+        }
+        else if (marks >= 75) {
+            System.out.println("Grade: B");
+        }
+        else if (marks >= 50) {
+            System.out.println("Grade: C");
+        }
+        else {
+            System.out.println("Fail");
+        }
+        sc.close();
+    }
+}
+Sample Output:
+Enter student marks: 85
+Grade: B
